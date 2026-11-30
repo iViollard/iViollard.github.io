@@ -4,3 +4,12 @@ collections:
   items:
         output: true
   jobs:
+url: "https://www.cmollard.co.uk"
+plugins:
+  - jekyll-sitemap
+exclude:
+  - Unused
+  - "http:"
+  - README.rtf
+  - Gemfile
+  - Gemfile.lock

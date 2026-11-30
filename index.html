@@ -2,7 +2,7 @@
 layout: default
 title: Christopher Mollard | Founder and Senior Product Designer, J4G Design
 ---
-<section class="container-fluid" data-section="home">
+<section id="about" class="container-fluid" data-section="home">
 
     <!-- Personal Flexy Section -->
     <div class="row flex-row">
@@ -101,57 +101,35 @@ Our services include <a href="https://www.j4gdesign.co.uk/services/aeo/">AI visi
 
 </section>
 
-<!-- Blog carousel start -->
-<section id="blog owl-carousel" data-section="owl-carousel" data-animation-origin="bottom" data-animation-duration="500" data-animation-delay="400" data-animation-distance="100px">
-    <div class="owl-carousel owl-theme">
-        {% for post in site.posts limit:5 %}
-        <div class="item">
-            <div class="feat-post text-center">
-                <div class="feat-wrapper">
-                    <div class="feat-metas">
-                        <p href="#!" class="meta-date">{{ post.date | date_to_string }}</p>in <a href="blog.html" class="meta-cat">blog</a>
-                        <h3 class="font-accident-two-normal text-nowrap color-red">{{ post.blogtitle }}</h3>
-                        <hr>
-                        <p>{% for tag in post.tags %} {{ tag }}, {% endfor %}</p>
-                        <div class="morelink"><a href="{{ post.url }}" class="btn btn-wh-trans btn">Read blog post</a></div>
-                    </div>
-                </div>
-            </div>
-            <img src="{{ post.carouselimgurl }}" class="img-responsive" alt="01 - {{ post.carouselimgalt }}">
-        </div>
-        {% endfor %}
-    </div>
-    <div class="e-divider-6"></div>
-</section>
 
-<!-- Blog carousel ends -->
 
+<div id="experience"></div>
 <section id="professional" class="container-fluid" data-section="home">
 
     <div class="row flex-row">
 
         <div id="pro-experience" class="col-md-4 flex-column dark nopadding ui-block-color02 flex-col" data-animation-origin="bottom" data-animation-duration="300" data-animation-delay="800" data-animation-distance="200px">
             <div class="padding-50 flex-panel">
-                <h3 class="font-accident-two-normal uppercase title"><a href="cv.html">Employment</a></h3>
+                <h3 class="font-accident-two-normal uppercase title">Employment</h3>
                 <div class="dividewhite4"></div>
                 <div class="experience">
                     {% for job in site.jobs %}
                     <ul class="">
                         <li class="date">{{ job.datestarted }} - {{ job.datefinished }}</li>
                         <li class="company uppercase">
-                            <a href="cv.html#{{ job.anchorID }}">{{ job.companytitle }}</a>
+                            <a href="#{{ job.anchorID }}">{{ job.companytitle }}</a>
                         </li>
                         <li class="position">{{ job.jobtitle }}</li>
                     </ul>
                     {% endfor %}
                 </div>
-                <a href="cv.html" class="btn btn-wh-trans btn">Learn more</a>
+                <a href="#timeline" class="btn btn-wh-trans btn">See the timeline</a>
                 <div class="dividewhite1"></div>
             </div>
         </div>
         <div id="circle-skills" class="col-md-8 flex-column dark nopadding ui-block-color03 flex-col" data-section="progress" data-animation-origin="right" data-animation-duration="400" data-animation-delay="1100" data-animation-distance="200px">
             <div class="padding-50 flex-panel">
-                <h3 class="font-accident-two-normal uppercase title"><a href="cv.html">Professional skills</a></h3>
+                <h3 class="font-accident-two-normal uppercase title">Professional skills</h3>
                 <div class="dividewhite1"></div>
                 <div class="row">
 
@@ -229,7 +207,7 @@ Our services include <a href="https://www.j4gdesign.co.uk/services/aeo/">AI visi
 
                     <div class="col-xs-12 nopadding">
                         <div class="progressbar text-center">
-                            <a href="cv.html" class="btn btn-wh-trans btn">Learn more about my skills</a>
+                            <a href="/assets_CM/documents/ChristopherMollard_CV.pdf" target="_blank" class="btn btn-wh-trans btn">Download my CV</a>
                         </div>
                         <div class="dividewhite1"></div>
                     </div>
@@ -243,6 +221,49 @@ Our services include <a href="https://www.j4gdesign.co.uk/services/aeo/">AI visi
 
     </div>
 
+</section>
+<!-- Timeline Block -->
+    <section id="timeline" class="light inner-section">
+
+        <div class="container-fluid nopadding">
+
+            <div class="text-center" data-animation-origin="top" data-animation-duration="400" data-animation-delay="400" data-animation-distance="30px">
+                <div class="dividewhite4"></div>
+                <h3 class="font-accident-two-normal uppercase">Professional Timeline</h3>
+                <div class="dividewhite1"></div>
+            </div>
+            <div class="dividewhite4"></div>
+            <ul class="timeline-vert timeline">
+                {% for job in site.jobs %}
+                <li id="{{ job.anchorID }}" class="{{ job.classes }}">
+                    <div class="timeline-badge primary"><i class="flaticon-pens15"></i></div>
+                    <div class="timeline-panel" data-animation-origin="left" data-animation-duration="400" data-animation-delay="400" data-animation-distance="25px">
+                        <p class="timeline-time fontcolor-invert">{{ job.datestarted }} - {{ job.datefinished }}</p>
+                        <div class="timeline-photo {{ job.imagecss }}"></div>
+                        <div class="timeline-heading">
+                            <h4 class="font-accident-two-normal uppercase"><a href="{{ job.companyurl }}" target="_blank" class="timeline-header-link">{{ job.companytitle }}, {{ job.location }}</a></h4>
+                            <h6 class="uppercase">{{ job.jobtitle }}</h6>
+                            {{ job.content }}
+                        </div>
+                    </div>
+                </li>
+                {% endfor %}
+            </ul>
+
+            <div class="dividewhite6"></div>
+
+        </div>
+
+    </section>
+    <!-- /Timeline Block -->
+
+<div id="work"></div>
+<section class="inner-section padding-50 ui-menu-color03">
+        <div class="container-fluid nopadding">
+            <h2 class="font-accident-two-bold color01">Work</h2>
+            <h4 class="font-accident-two-light color01 uppercase subtitle">Selected projects</h4>
+            <p class="small color01">A selection of brand, website and product design work. You can see more recent projects from the studio on the <a href="https://www.j4gdesign.co.uk/work/" style="color:#ECB826;text-decoration:underline">J4G Design work pages</a>.</p>
+        </div>
 </section>
 <!-- Portfolio items begin -->
 <section class="works" data-section="portfolio">
@@ -270,3 +291,69 @@ Our services include <a href="https://www.j4gdesign.co.uk/services/aeo/">AI visi
     </div>
 </section>
 <!-- Portfolio items end -->
+
+<div id="writing"></div>
+<section class="inner-section padding-50 ui-menu-color06">
+        <div class="container-fluid nopadding">
+            <h2 class="font-accident-two-bold color01">Writing</h2>
+            <h4 class="font-accident-two-light color01 uppercase subtitle">Articles on UX, design and branding</h4>
+        </div>
+</section>
+<section class="inner-section light bg-color01 padding-50">
+<div class="container-fluid">
+<div class="row" style="display:flex;flex-wrap:wrap">
+{% for post in site.posts %}
+<div class="col-md-6 col-sm-12" style="margin-bottom:24px">
+<p class="small uppercase">{{ post.date | date: "%B %Y" }}</p>
+<h4 class="font-accident-two-normal"><a href="{{ post.url }}">{{ post.blogtitle }}</a></h4>
+<p>{{ post.smalldesc }}</p>
+</div>
+{% endfor %}
+</div>
+</div>
+</section>
+
+<div id="contact"></div>
+<section class="inner-section padding-50 ui-menu-color04">
+        <div class="container-fluid nopadding">
+            <h2 class="font-accident-two-bold color01">Contact</h2>
+            <h4 class="font-accident-two-light color01 uppercase subtitle">Get in touch</h4>
+            <p class="small color01">For new projects, the quickest route is through <a href="https://www.j4gdesign.co.uk/contact/" style="color:#ECB826;text-decoration:underline">J4G Design</a>.</p>
+        </div>
+</section>
+<section id="contacts-data" class="inner-block padding-50" style="background:#fff">
+        <div class="container-fluid nopadding">
+            <div class="dividewhite8"></div>
+            <div class="row">
+                <div class="col-md-12" data-animation-origin="right" data-animation-duration="500" data-animation-delay="500" data-animation-distance="25px">
+                    <div class="row">
+                        <div class="col-sm-2"><span class="font-accident-two-bold uppercase">Phone:</span></div>
+                        <div class="col-sm-10">
+                            <p class="small"><a href="tel:00447833247577">0044 78332 47577</a></p>
+                        </div>
+                    </div>
+                    <div class="row">
+                            <div class="col-sm-2"><span class="font-accident-two-bold uppercase">Studio:</span></div>
+                            <div class="col-sm-10">
+                                <p class="small"><a href="https://www.j4gdesign.co.uk/">J4G Design</a>, Fulham, London</p>
+                            </div>
+                        </div>
+                    <div class="row">
+                        <div class="col-sm-2"><span class="font-accident-two-bold uppercase">Email:</span></div>
+                        <div class="col-sm-10">
+                            <p class="small"><a href="mailto:christopher@j4gdesign.co.uk">christopher@j4gdesign.co.uk</a></p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-2"><span class="font-accident-two-bold uppercase">LinkedIn:</span></div>
+                        <div class="col-sm-10">
+                            <p class="small"><a href="https://www.linkedin.com/in/christopher-mollard-b5952137/" target="_blank">Christopher Mollard</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="dividewhite1"></div>
+
+        </div>
+    </section>
+
