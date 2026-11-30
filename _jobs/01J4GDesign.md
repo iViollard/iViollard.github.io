@@ -1,7 +1,7 @@
 ---
 companytitle: J4G Design
 companyurl: https://www.j4gdesign.co.uk/
-jobtitle: Founder and Director
+jobtitle: Founder and UX Designer
 datestarted: Sep 2016
 datefinished: present
 location: London
