@@ -4,7 +4,7 @@ collections:
   items:
         output: true
   jobs:
-url: "https://www.cmollard.co.uk"
+url: "https://cmollard.co.uk"
 plugins:
   - jekyll-sitemap
 exclude:

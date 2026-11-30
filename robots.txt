@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.cmollard.co.uk/sitemap.xml
+Sitemap: https://cmollard.co.uk/sitemap.xml
