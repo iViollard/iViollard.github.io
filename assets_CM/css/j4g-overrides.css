@@ -1,7 +1,7 @@
 /* 30 Nov 2026 refresh: J4G off-white ground, portrait, mobile fixes */
 body.boxed, .boxed { background-image: none !important; background-color: #F6F5F1 !important; }
 
-.photo-01 { background-image: url("../images/chris-mollard-portrait.jpg") !important; background-position: center 8% !important; }
+.photo-01 { background-image: url("../images/chris-mollard-desk.jpg") !important; background-position: 18% center !important; }
 
 /* Name and title never clip */
 #top-navigation .ident .vc-name .name .name-title,
@@ -21,3 +21,5 @@ body.boxed, .boxed { background-image: none !important; background-color: #F6F5F
 .tools-block { margin: 12px 12px 24px; }
 .tools-list { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tools-list li { background: #fff; color: #122327; border: 1px solid #1F6F85; border-radius: 3px; padding: 6px 12px; font-size: 14px; }
+
+@media (max-width: 991px) { #top-navigation .ident .vc-photo.photo-01 { min-height: 320px !important; } }
