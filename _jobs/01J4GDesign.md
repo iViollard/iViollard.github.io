@@ -1,7 +1,7 @@
 ---
 companytitle: J4G Design
 companyurl: https://www.j4gdesign.co.uk/
-jobtitle: Founder and UX Designer
+jobtitle: Founder and Senior Product Designer
 datestarted: Sep 2016
 datefinished: present
 location: London
@@ -12,7 +12,7 @@ classes:
 imagecss: timeline-samuel-01
 ---
 <p>
-I founded J4G Design in 2016 as a UX consultancy, and it has grown into a design and growth studio in Fulham for premium independent businesses. We look after the brand and website as well as SEO, AI visibility and Google Ads. Every client gets a live dashboard showing which marketing brings in each enquiry and job, so it's always clear what is working.
+In 2016 I founded J4G Design to offer <a href="https://www.j4gdesign.co.uk/services/user-experience-design/">UX design services</a> as a contractor. Since then J4G Design has grown into a <a href="https://www.j4gdesign.co.uk/location/fulham/">design studio based in Fulham</a> that concentrates on building digital growth for businesses. Our services include <a href="https://www.j4gdesign.co.uk/services/aeo/">AEO</a>, <a href="https://www.j4gdesign.co.uk/services/seo/">SEO</a> and <a href="https://www.j4gdesign.co.uk/services/user-experience-design/">UX consultancy</a> as well as <a href="https://www.j4gdesign.co.uk/services/website-design/">website design</a> and <a href="https://www.j4gdesign.co.uk/services/branding/">branding</a>.
     
 I strive to be involved in the wider world of UX by attending Meet Up events and staying involved with the Product Design course at Brunel University. I am a guest lecturer on User Experience and attend <a href="http://madeinbrunel.com/" target="_blank">Made In Brunel</a> every year.
 </p>
